@@ -24,7 +24,6 @@ I'm a **Software Engineering student (2024–28)** at **Superior College, Mian C
 - 🎓 Studying Software Engineering (Batch 2024–28)
 - 🌱 Currently deepening my knowledge of trees, heaps and graphs in C++
 - 🤝 Open to open source collaboration and learning opportunities
-- 📫 Reach me at **ranaalihassnain07@gmail.com**
 
 ---
 
